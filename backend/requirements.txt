@@ -1,0 +1,13 @@
+fastapi
+uvicorn[standard]
+sqlmodel
+psycopg2-binary
+pgvector
+sentence-transformers
+python-jose[cryptography]
+passlib[bcrypt]
+python-multipart
+torch
+numpy
+scikit-learn
+bcrypt==4.1.2
